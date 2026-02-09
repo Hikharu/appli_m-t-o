@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La plus belle appli météo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>La météo sur 5 jours</h1>
+
+    <div class="search">
+      <input type="text" id="city-input" placeholder="Entrez une ville..." />
+      <button id="search-btn">Rechercher</button>
+    </div>
+
+    <h2 id="city-name"></h2>
+
+    <div id="weather-container" class="weather-container"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
